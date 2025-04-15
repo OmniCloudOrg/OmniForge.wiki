@@ -22,5 +22,4 @@ This wiki contains automatically generated documentation from the Rust codebase.
 * [temp](temp)
 * [interfaces_mod](interfaces_mod)
 * [interfaces_director_mod](interfaces_director_mod)
-* [interfaces_agent_mod](interfaces_agent_mod)
 * [interfaces__old](interfaces__old)
